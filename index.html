@@ -262,7 +262,7 @@
                 pointer-events: none;
             }
             .hero-bg {
-                background-image: url('bg.jpg');
+                background-image: url('https://www.ecovacs-tech.com/uploads/img-1783060981405-143420623.jpg');
                 background-size: cover;
                 background-position: center top;
                 background-repeat: no-repeat;
@@ -782,6 +782,30 @@
                     0 0 40px rgba(12, 130, 255, 0.3),
                     0 0 80px rgba(0, 212, 255, 0.1);
             }
+
+            /* 访客统计：右下角透明最小字 */
+            .visitor-counter {
+                position: fixed;
+                right: 6px;
+                bottom: 4px;
+                z-index: 60;
+                padding: 0;
+                background: transparent;
+                user-select: none;
+                pointer-events: none;
+            }
+            .visitor-counter img {
+                display: block;
+                width: 45px;
+                height: 18px;
+                opacity: 0.25;
+                filter: grayscale(100%) contrast(0.8);
+                transition: opacity 0.3s ease;
+            }
+            .visitor-counter:hover img {
+                opacity: 0.6;
+                filter: grayscale(50%);
+            }
         }
     </style>
 </head>
@@ -867,261 +891,6 @@
                 </div>
             </div>
         </div>
-    </section>
-
-    <!-- 两大参赛主题 -->
-    <section class="py-28 px-6 max-w-[1320px] mx-auto relative overflow-hidden digital-noise">
-         
- 
-
-        <div class="text-center mb-16 relative z-10">
-            <div class="inline-block mb-4">
-                <span class="text-cyber-blue text-xs tracking-[0.4em] uppercase">// TRACKS</span>
-            </div>
-            <h3 class="font-bold text-white mb-4 font-display" style="font-size:40px;">
-                <span class="text-cyber-cyan">[</span> <span class="neon-text-effect">两大参赛主题</span> <span class="text-cyber-cyan">]</span>
-            </h3>
-            <p class="text-cyber-gray max-w-xl mx-auto">创新由你定义</p>
-        </div>
-
-        <div class="grid md:grid-cols-2 gap-8 relative z-10">
-            <!-- 实用场景赛道 -->
-            <div class="relative float-card group hex-corner depth-card">
-                <div class="corner-decor corner-tl"></div>
-                <div class="corner-decor corner-tr"></div>
-                <div class="corner-decor corner-bl"></div>
-                <div class="corner-decor corner-br"></div>
-                <div class="absolute inset-0 bg-gradient-to-br from-cyber-blue/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl blur-xl"></div>
-                <div class="relative holographic-box rounded-xl p-8 overflow-hidden">
-                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-cyber-blue/20 rounded-full blur-3xl group-hover:bg-cyber-blue/30 transition-all duration-500"></div>
-                    <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyber-blue/50 to-transparent"></div>
-
-                    <div class="relative z-10">
-                        <div class="flex items-center gap-4 mb-6">
-                            <div class="w-14 h-14 rounded-lg border border-cyber-blue/40 flex items-center justify-center bg-cyber-blue/10 group-hover:bg-cyber-blue/20 transition-all duration-300 relative overflow-hidden animated-border">
-                                <div class="absolute inset-0 pixel-grid opacity-30"></div>
-                                <svg class="w-7 h-7 text-cyber-blue relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-                                </svg>
-                            </div>
-                            <div>
-                                <h4 class="text-xl font-bold text-white group-hover:text-cyber-cyan transition-colors">实用场景赛道</h4>
-                                <p class="text-xs text-cyber-blue/70 tracking-wider mt-1">PRACTICAL SCENARIO</p>
-                            </div>
-                        </div>
-
-                        <p class="text-cyber-gray mb-6 leading-relaxed">聚焦真实场景痛点，产出可落地的实用解决方案</p>
-
-                        <div class="grid grid-cols-4 gap-3 text-sm text-gray-300">
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
-                                <span class="text-cyber-blue font-bold">▸</span>
-                                <span>家庭场景</span>
-                            </div>
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
-                                <span class="text-cyber-blue font-bold">▸</span>
-                                <span>零售场景</span>
-                            </div>
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
-                                <span class="text-cyber-blue font-bold">▸</span>
-                                <span>工业场景</span>
-                            </div>
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
-                                <span class="text-cyber-blue font-bold">▸</span>
-                                <span>更多场景</span>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 创意玩法赛道 -->
-            <div class="relative float-card group depth-card">
-                <div class="corner-decor corner-tl" style="border-color: rgba(0, 212, 255, 0.6);"></div>
-                <div class="corner-decor corner-tr" style="border-color: rgba(0, 212, 255, 0.6);"></div>
-                <div class="corner-decor corner-bl" style="border-color: rgba(0, 212, 255, 0.6);"></div>
-                <div class="corner-decor corner-br" style="border-color: rgba(0, 212, 255, 0.6);"></div>
-                <div class="absolute inset-0 bg-gradient-to-br from-cyber-cyan/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl blur-xl"></div>
-                <div class="relative holographic-box rounded-xl p-8 overflow-hidden" style="border: 1px solid rgba(0, 212, 255, 0.2);">
-                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-cyber-cyan/20 rounded-full blur-3xl group-hover:bg-cyber-cyan/30 transition-all duration-500"></div>
-                    <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyber-cyan/50 to-transparent"></div>
-
-                    <div class="relative z-10">
-                        <div class="flex items-center gap-4 mb-6">
-                            <div class="w-14 h-14 rounded-lg border border-cyber-cyan/40 flex items-center justify-center bg-cyber-cyan/10 group-hover:bg-cyber-cyan/20 transition-all duration-300 relative overflow-hidden animated-border">
-                                <div class="absolute inset-0 pixel-grid opacity-30"></div>
-                                <svg class="w-7 h-7 text-cyber-cyan relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
-                                </svg>
-                            </div>
-                            <div>
-                                <h4 class="text-xl font-bold text-white group-hover:text-cyber-cyan transition-colors">创意玩法赛道</h4>
-                                <p class="text-xs text-cyber-cyan/70 tracking-wider mt-1">CREATIVE PLAYGROUND</p>
-                            </div>
-                        </div>
-
-                        <p class="text-cyber-gray mb-6 leading-relaxed">不限场景边界，鼓励脑洞大开的创意探索</p>
-
-                        <div class="grid grid-cols-4 gap-3 text-sm text-gray-300">
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10">
-                                <span class="text-cyber-cyan font-bold">▸</span>
-                                <span>艺术创作</span>
-                            </div>
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10">
-                                <span class="text-cyber-cyan font-bold">▸</span>
-                                <span>社交陪伴</span>
-                            </div>
-
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10">
-                                <span class="text-cyber-cyan font-bold">▸</span>
-                                <span>更多</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 参赛要求 -->
-    <section class="py-28 px-6 max-w-[880px] mx-auto relative overflow-hidden digital-noise">
-         
-         
- 
-
-        <div class="text-center mb-16 relative z-10">
-            <div class="inline-block mb-4">
-                <span class="text-cyber-blue text-xs tracking-[0.4em] uppercase">// REQUIREMENTS</span>
-            </div>
-            <h3 class="font-bold text-white mb-4 font-display" style="font-size:32px;">
-                <span class="text-cyber-cyan">[</span> <span class="shimmer-text">参赛要求</span> <span class="text-cyber-cyan">]</span>
-            </h3>
-        </div>
-
-        <div class="relative z-10 space-y-6">
-
-            <div class="holographic-box rounded-xl p-8 float-card group relative overflow-hidden depth-card animated-border">
-                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyber-blue/50 to-transparent"></div>
-                <div class="absolute -bottom-20 -right-20 w-56 h-56 bg-cyber-blue/10 rounded-full blur-3xl"></div>
-
-                    <div class="flex items-start gap-3 p-3">
-                            <span class="text-cyber-cyan mt-0.5 font-bold">▸</span>
-                            <div>
-                                <p class="font-medium text-white">作品要求</p>
-                                <p class="text-sm text-cyber-gray mt-0.5">基于八界，提交Demo视频+ 项目说明文档
-                    （须为原创作品，不得侵犯他人知识产权）</p>
-                            </div>
-                        </div>
-                    <div class="flex items-start gap-3 p-3">
-                            <span class="text-cyber-cyan mt-0.5 font-bold">▸</span>
-                            <div>
-                                <p class="font-medium text-white">提交材料</p>
-
-                            </div>
-                        </div>
-                    <div class="grid grid-cols-3 gap-3 text-sm text-gray-300">
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
-                                <span class="number-counter text-lg">1</span>
-                                <span>项目名称与简介</span>
-                            </div>
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
-                                <span class="number-counter text-lg">2</span>
-                                <span>场景痛点描述</span>
-                            </div>
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
-                                <span class="number-counter text-lg">3</span>
-                                <span>技术实现方案</span>
-                            </div>
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
-                                <span class="number-counter text-lg">4</span>
-                                <span>DEMO视频（展示实际运行效果）</span>
-                            </div>
-                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
-                                <span class="number-counter text-lg">5</span>
-                                <span>代码/技术文档（可选）</span>
-                            </div>
-
-                        </div>
-
-                <!-- 连接线装饰 -->
-                <div class="hidden md:block absolute top-[60px] left-[calc(10%+40px)] right-[calc(10%+40px)] h-px">
-                    <div class="flex justify-between items-center">
-                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-cyber-blue/30 to-transparent"></div>
-                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-cyber-cyan/30 to-transparent"></div>
-                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-cyber-blue/30 to-transparent"></div>
-                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-cyber-cyan/30 to-transparent"></div>
-                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-gray-500/20 to-transparent"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- 资源支持 -->
-    <section class="py-28 px-6 max-w-[1200px] mx-auto relative   overflow-hidden digital-noise">
-        <!-- 新增：脉冲波纹 -->
-        <div class="pulse-wave" style="top: 40%; left: 10%; width: 60px; height: 60px;"></div>
-        <div class="pulse-wave" style="bottom: 30%; right: 10%; width: 70px; height: 70px; animation-delay: 1.5s;"></div>
-
-        <div class="absolute top-20 right-0 w-72 h-72 glow-orb-blue opacity-35"></div>
-        <div class="absolute bottom-20 left-0 w-64 h-64 glow-orb-purple opacity-30"></div>
-        <div class="absolute bottom-1/3 right-1/4 opacity-30 hex-animate" style="animation-duration: 38s; animation-direction: reverse;">
-            <div class="hexagon" style="width: 90px; height: 51.96px;"></div>
-        </div>
-        
-        <div class="text-center mb-16 relative z-10">
-            <div class="inline-block mb-4">
-                <span class="text-cyber-blue text-xs tracking-[0.4em] uppercase">// SUPPORT</span>
-            </div>
-            <h3 class="font-bold text-white mb-4 font-display" style="font-size:32px;">
-                <span class="text-cyber-cyan">[</span> <span class="shimmer-text">资源支持</span> <span class="text-cyber-cyan">]</span>
-            </h3>
-             
-        </div>
-
-        <div class="grid grid-cols-2 md:grid-cols-3 gap-6 relative z-10">
-             
-
-            <div class="float-card group glass-card rounded-xl p-6 text-center relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyber-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                <div class="absolute -bottom-10 -right-10 w-24 h-24 bg-cyber-blue/20 rounded-full blur-2xl group-hover:bg-cyber-blue/30 transition-all duration-500"></div>
-                <div class="w-16 h-16 mx-auto mb-4 rounded-2xl border border-cyber-blue/30 flex items-center justify-center bg-cyber-blue/10 group-hover:bg-cyber-blue/20 group-hover:scale-110 transition-all duration-300 relative overflow-hidden">
-                    <div class="absolute inset-0 pixel-grid opacity-20"></div>
-                    <svg class="w-7 h-7 text-cyber-blue relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
-                    </svg>
-                </div>
-                <h5 class="text-white font-bold mb-1 group-hover:text-cyber-cyan transition-colors">专业培训</h5>
-                <p class="text-xs text-cyber-gray leading-relaxed">科沃斯内部导师团，定期开展技术答疑与场景共创沙龙，助力创意从0到1落地</p>
-            </div>
-
-            <div class="float-card group glass-card rounded-xl p-6 text-center relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyber-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                <div class="absolute -bottom-10 -right-10 w-24 h-24 bg-cyber-blue/20 rounded-full blur-2xl group-hover:bg-cyber-blue/30 transition-all duration-500"></div>
-                <div class="w-16 h-16 mx-auto mb-4 rounded-2xl border border-cyber-blue/30 flex items-center justify-center bg-cyber-blue/10 group-hover:bg-cyber-blue/20 group-hover:scale-110 transition-all duration-300 relative overflow-hidden">
-                    <div class="absolute inset-0 pixel-grid opacity-20"></div>
-                    <svg class="w-7 h-7 text-cyber-blue relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-                    </svg>
-                </div>
-                <h5 class="text-white font-bold mb-1 group-hover:text-cyber-cyan transition-colors">开源文档</h5>
-                <p class="text-xs text-cyber-gray leading-relaxed">提供开源文档</p>
-            </div>
-
-            <div class="float-card group glass-card rounded-xl p-6 text-center relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyber-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                <div class="absolute -bottom-10 -right-10 w-24 h-24 bg-cyber-blue/20 rounded-full blur-2xl group-hover:bg-cyber-blue/30 transition-all duration-500"></div>
-                <div class="w-16 h-16 mx-auto mb-4 rounded-2xl border border-cyber-blue/30 flex items-center justify-center bg-cyber-blue/10 group-hover:bg-cyber-blue/20 group-hover:scale-110 transition-all duration-300 relative overflow-hidden">
-                    <div class="absolute inset-0 pixel-grid opacity-20"></div>
-                    <svg class="w-7 h-7 text-cyber-blue relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-                    </svg>
-                </div>
-                <h5 class="text-white font-bold mb-1 group-hover:text-cyber-cyan transition-colors">八界实体</h5>
-                <p class="text-xs text-cyber-gray leading-relaxed">每组报名团队配备1台八界实体机器人，真机调试</p>
-            </div>
-        </div>
-
-      
     </section>
 
     <!-- 奖项设置 -->
@@ -1260,62 +1029,495 @@
         </div>
     </section>
 
-    <!-- 报名入口 -->
-    <section class="py-28 px-6 max-w-5xl mx-auto relative  overflow-hidden digital-noise">
-        <div class="pulse-wave" style="top: 50%; left: 50%; width: 150px; height: 150px; transform: translate(-50%, -50%);"></div>
+    <!-- 两大参赛主题 -->
+    <section class="py-28 px-6 max-w-[1320px] mx-auto relative overflow-hidden digital-noise">
+         
+ 
 
-        <div class="absolute top-1/2 left-0 w-96 h-96 glow-orb-blue opacity-35"></div>
-        <div class="absolute top-1/3 right-0 w-80 h-80 glow-orb-blue opacity-35"></div>
-        <div class="absolute top-10 left-1/4 opacity-30 hex-animate" style="animation-duration: 36s;">
-            <div class="hexagon" style="width: 60px; height: 34.64px;"></div>
+        <div class="text-center mb-16 relative z-10">
+            <div class="inline-block mb-4">
+                <span class="text-cyber-blue text-xs tracking-[0.4em] uppercase">// TRACKS</span>
+            </div>
+            <h3 class="font-bold text-white mb-4 font-display" style="font-size:40px;">
+                <span class="text-cyber-cyan">[</span> <span class="neon-text-effect">两大参赛主题</span> <span class="text-cyber-cyan">]</span>
+            </h3>
+            <p class="text-cyber-gray max-w-xl mx-auto">创新由你定义</p>
         </div>
-        <div class="absolute bottom-10 right-1/4 opacity-25 hex-animate" style="animation-duration: 40s; animation-direction: reverse;">
-            <div class="hexagon" style="width: 80px; height: 46.19px;"></div>
+
+        <div class="grid md:grid-cols-2 gap-8 relative z-10">
+            <!-- 实用场景赛道 -->
+            <div class="relative float-card group hex-corner depth-card h-full">
+                <div class="corner-decor corner-tl"></div>
+                <div class="corner-decor corner-tr"></div>
+                <div class="corner-decor corner-bl"></div>
+                <div class="corner-decor corner-br"></div>
+                <div class="absolute inset-0 bg-gradient-to-br from-cyber-blue/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl blur-xl"></div>
+                <div class="relative holographic-box rounded-xl p-8 overflow-hidden">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-cyber-blue/20 rounded-full blur-3xl group-hover:bg-cyber-blue/30 transition-all duration-500"></div>
+                    <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyber-blue/50 to-transparent"></div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-14 h-14 rounded-lg border border-cyber-blue/40 flex items-center justify-center bg-cyber-blue/10 group-hover:bg-cyber-blue/20 transition-all duration-300 relative overflow-hidden animated-border">
+                                <div class="absolute inset-0 pixel-grid opacity-30"></div>
+                                <svg class="w-7 h-7 text-cyber-blue relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-white group-hover:text-cyber-cyan transition-colors">实用场景赛道</h4>
+                                <p class="text-xs text-cyber-blue/70 tracking-wider mt-1">PRACTICAL SCENARIO</p>
+                            </div>
+                        </div>
+
+                        <p class="text-cyber-gray mb-6 leading-relaxed">聚焦真实场景痛点，产出可落地的实用解决方案</p>
+
+                        <div class="grid grid-cols-4 gap-3 text-sm text-gray-300">
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
+                                <span class="text-cyber-blue font-bold">▸</span>
+                                <span>家庭场景</span>
+                            </div>
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
+                                <span class="text-cyber-blue font-bold">▸</span>
+                                <span>零售场景</span>
+                            </div>
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
+                                <span class="text-cyber-blue font-bold">▸</span>
+                                <span>工业场景</span>
+                            </div>
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
+                                <span class="text-cyber-blue font-bold">▸</span>
+                                <span>更多场景</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 创意玩法赛道 -->
+            <div class="relative float-card group depth-card">
+                <div class="corner-decor corner-tl" style="border-color: rgba(0, 212, 255, 0.6);"></div>
+                <div class="corner-decor corner-tr" style="border-color: rgba(0, 212, 255, 0.6);"></div>
+                <div class="corner-decor corner-bl" style="border-color: rgba(0, 212, 255, 0.6);"></div>
+                <div class="corner-decor corner-br" style="border-color: rgba(0, 212, 255, 0.6);"></div>
+                <div class="absolute inset-0 bg-gradient-to-br from-cyber-cyan/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl blur-xl"></div>
+                <div class="relative holographic-box rounded-xl p-8 overflow-hidden" style="border: 1px solid rgba(0, 212, 255, 0.2);">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-cyber-cyan/20 rounded-full blur-3xl group-hover:bg-cyber-cyan/30 transition-all duration-500"></div>
+                    <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyber-cyan/50 to-transparent"></div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-14 h-14 rounded-lg border border-cyber-cyan/40 flex items-center justify-center bg-cyber-cyan/10 group-hover:bg-cyber-cyan/20 transition-all duration-300 relative overflow-hidden animated-border">
+                                <div class="absolute inset-0 pixel-grid opacity-30"></div>
+                                <svg class="w-7 h-7 text-cyber-cyan relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-white group-hover:text-cyber-cyan transition-colors">创意玩法赛道</h4>
+                                <p class="text-xs text-cyber-cyan/70 tracking-wider mt-1">CREATIVE PLAYGROUND</p>
+                            </div>
+                        </div>
+
+                        <p class="text-cyber-gray mb-6 leading-relaxed">不限场景边界，鼓励脑洞大开的创意探索</p>
+
+                        <div class="grid grid-cols-4 gap-3 text-sm text-gray-300">
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10">
+                                <span class="text-cyber-cyan font-bold">▸</span>
+                                <span>艺术创作</span>
+                            </div>
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10">
+                                <span class="text-cyber-cyan font-bold">▸</span>
+                                <span>社交陪伴</span>
+                            </div>
+
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10">
+                                <span class="text-cyber-cyan font-bold">▸</span>
+                                <span>更多</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 参赛要求 -->
+    <section class="py-28 px-6 max-w-[1200px] mx-auto relative overflow-hidden digital-noise">
+         
+         
+ 
+
+        <div class="text-center mb-16 relative z-10">
+            <div class="inline-block mb-4">
+                <span class="text-cyber-blue text-xs tracking-[0.4em] uppercase">// REQUIREMENTS</span>
+            </div>
+            <h3 class="font-bold text-white mb-4 font-display" style="font-size:32px;">
+                <span class="text-cyber-cyan">[</span> <span class="shimmer-text">参赛要求</span> <span class="text-cyber-cyan">]</span>
+            </h3>
+        </div>
+
+        <div class="relative z-10 space-y-6">
+
+            <div class="holographic-box rounded-xl p-8 float-card group relative overflow-hidden depth-card animated-border">
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyber-blue/50 to-transparent"></div>
+                <div class="absolute -bottom-20 -right-20 w-56 h-56 bg-cyber-blue/10 rounded-full blur-3xl"></div>
+
+                    <div class="flex items-start gap-3 p-3">
+                            <span class="text-cyber-cyan mt-0.5 font-bold">▸</span>
+                            <div>
+                                <p class="font-medium text-white">作品要求</p>
+                                <p class="text-sm text-cyber-gray mt-0.5">基于八界，提交Demo视频+ 项目说明文档
+                    （须为原创作品，不得侵犯他人知识产权）</p>
+                            </div>
+                        </div>
+                    <div class="flex items-start gap-3 p-3">
+                            <span class="text-cyber-cyan mt-0.5 font-bold">▸</span>
+                            <div>
+                                <p class="font-medium text-white">提交材料</p>
+
+                            </div>
+                        </div>
+                    <div class="grid grid-cols-3 gap-3 text-sm text-gray-300">
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
+                                <span class="number-counter text-lg">1</span>
+                                <span>项目名称与简介</span>
+                            </div>
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
+                                <span class="number-counter text-lg">2</span>
+                                <span>场景痛点描述</span>
+                            </div>
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
+                                <span class="number-counter text-lg">3</span>
+                                <span>技术实现方案</span>
+                            </div>
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
+                                <span class="number-counter text-lg">4</span>
+                                <span>DEMO视频（展示实际运行效果）</span>
+                            </div>
+                            <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-cyber-cyan/5 border border-cyber-cyan/10 holographic-box">
+                                <span class="number-counter text-lg">5</span>
+                                <span>代码/技术文档（可选）</span>
+                            </div>
+
+                        </div>
+
+                <!-- 连接线装饰 -->
+                <div class="hidden md:block absolute top-[60px] left-[calc(10%+40px)] right-[calc(10%+40px)] h-px">
+                    <div class="flex justify-between items-center">
+                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-cyber-blue/30 to-transparent"></div>
+                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-cyber-cyan/30 to-transparent"></div>
+                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-cyber-blue/30 to-transparent"></div>
+                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-cyber-cyan/30 to-transparent"></div>
+                        <div class="w-6 h-px bg-gradient-to-r from-transparent via-gray-500/20 to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 资源支持 -->
+    <section class="py-28 px-6 max-w-[1200px] mx-auto relative   overflow-hidden digital-noise">
+        <!-- 新增：脉冲波纹 -->
+        <div class="pulse-wave" style="top: 40%; left: 10%; width: 60px; height: 60px;"></div>
+        <div class="pulse-wave" style="bottom: 30%; right: 10%; width: 70px; height: 70px; animation-delay: 1.5s;"></div>
+
+        <div class="absolute top-20 right-0 w-72 h-72 glow-orb-blue opacity-35"></div>
+        <div class="absolute bottom-20 left-0 w-64 h-64 glow-orb-purple opacity-30"></div>
+        <div class="absolute bottom-1/3 right-1/4 opacity-30 hex-animate" style="animation-duration: 38s; animation-direction: reverse;">
+            <div class="hexagon" style="width: 90px; height: 51.96px;"></div>
         </div>
         
-        <div class="relative glass-card-strong rounded-2xl p-8 md:p-12 overflow-hidden pulse-border hex-corner">
-            <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyber-blue/60 to-transparent"></div>
-            <div class="absolute -top-32 -right-32 w-80 h-80 bg-cyber-blue/15 rounded-full blur-3xl"></div>
-            <div class="absolute -bottom-32 -left-32 w-80 h-80 bg-cyber-cyan/15 rounded-full blur-3xl"></div>
-            <div class="absolute inset-0 data-stream opacity-30 pointer-events-none"></div>
+        <div class="text-center mb-16 relative z-10">
+            <div class="inline-block mb-4">
+                <span class="text-cyber-blue text-xs tracking-[0.4em] uppercase">// SUPPORT</span>
+            </div>
+            <h3 class="font-bold text-white mb-4 font-display" style="font-size:32px;">
+                <span class="text-cyber-cyan">[</span> <span class="shimmer-text">资源支持</span> <span class="text-cyber-cyan">]</span>
+            </h3>
+             
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6 relative z-10">
+             
+
+            <div class="relative float-card group hex-corner depth-card h-full">
+                <div class="corner-decor corner-tl"></div>
+                <div class="corner-decor corner-tr"></div>
+                <div class="corner-decor corner-bl"></div>
+                <div class="corner-decor corner-br"></div>
+                <div class="absolute inset-0 bg-gradient-to-br from-cyber-blue/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl blur-xl"></div>
+                <div class="relative holographic-box rounded-xl p-8 text-center overflow-hidden h-full">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyber-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="absolute -bottom-10 -right-10 w-24 h-24 bg-cyber-blue/20 rounded-full blur-2xl group-hover:bg-cyber-blue/30 transition-all duration-500"></div>
+                    <div class="w-14 h-14 mx-auto mb-4 rounded-lg border border-cyber-blue/40 flex items-center justify-center bg-cyber-blue/10 group-hover:bg-cyber-blue/20 transition-all duration-300 relative overflow-hidden animated-border">
+                        <div class="absolute inset-0 pixel-grid opacity-30"></div>
+                        <svg class="w-7 h-7 text-cyber-blue relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h5 class="text-white font-bold mb-1 text-lg group-hover:text-cyber-cyan transition-colors">专业培训</h5>
+                    <p class="text-sm text-cyber-gray leading-relaxed">科沃斯内部导师团，定期开展技术答疑与场景共创沙龙，助力创意从0到1落地</p>
+                </div>
+            </div>
+
+            <div class="relative float-card group hex-corner depth-card h-full">
+                <div class="corner-decor corner-tl"></div>
+                <div class="corner-decor corner-tr"></div>
+                <div class="corner-decor corner-bl"></div>
+                <div class="corner-decor corner-br"></div>
+                <div class="absolute inset-0 bg-gradient-to-br from-cyber-blue/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl blur-xl"></div>
+                <div class="relative holographic-box rounded-xl p-8 text-center overflow-hidden h-full">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyber-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="absolute -bottom-10 -right-10 w-24 h-24 bg-cyber-blue/20 rounded-full blur-2xl group-hover:bg-cyber-blue/30 transition-all duration-500"></div>
+                    <div class="w-14 h-14 mx-auto mb-4 rounded-lg border border-cyber-blue/40 flex items-center justify-center bg-cyber-blue/10 group-hover:bg-cyber-blue/20 transition-all duration-300 relative overflow-hidden animated-border">
+                        <div class="absolute inset-0 pixel-grid opacity-30"></div>
+                        <svg class="w-7 h-7 text-cyber-blue relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <h5 class="text-white font-bold mb-1 text-lg group-hover:text-cyber-cyan transition-colors">开源文档</h5>
+                    <p class="text-sm text-cyber-gray leading-relaxed">提供开源文档</p>
+                </div>
+            </div>
+
+            <div class="relative float-card group hex-corner depth-card h-full">
+                <div class="corner-decor corner-tl"></div>
+                <div class="corner-decor corner-tr"></div>
+                <div class="corner-decor corner-bl"></div>
+                <div class="corner-decor corner-br"></div>
+                <div class="absolute inset-0 bg-gradient-to-br from-cyber-blue/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl blur-xl"></div>
+                <div class="relative holographic-box rounded-xl p-8 text-center overflow-hidden h-full">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-cyber-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="absolute -bottom-10 -right-10 w-24 h-24 bg-cyber-blue/20 rounded-full blur-2xl group-hover:bg-cyber-blue/30 transition-all duration-500"></div>
+                    <div class="w-14 h-14 mx-auto mb-4 rounded-lg border border-cyber-blue/40 flex items-center justify-center bg-cyber-blue/10 group-hover:bg-cyber-blue/20 transition-all duration-300 relative overflow-hidden animated-border">
+                        <div class="absolute inset-0 pixel-grid opacity-30"></div>
+                        <svg class="w-7 h-7 text-cyber-blue relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h5 class="text-white font-bold mb-1 text-lg group-hover:text-cyber-cyan transition-colors">八界实体</h5>
+                    <p class="text-sm text-cyber-gray leading-relaxed">每组报名团队配备1台八界实体机器人，真机调试</p>
+                </div>
+            </div>
+        </div>
+
+      
+    </section>
+
+    <!-- 报名入口 -->
+    <section class="py-28 px-6 max-w-5xl mx-auto relative overflow-hidden digital-noise" style="background:
+        radial-gradient(ellipse at 15% 50%, rgba(255, 140, 50, 0.12) 0%, transparent 50%),
+        radial-gradient(ellipse at 85% 50%, rgba(255, 80, 80, 0.1) 0%, transparent 50%),
+        linear-gradient(180deg, rgba(45, 20, 8, 0.5) 0%, rgba(60, 25, 5, 0.6) 50%, rgba(45, 20, 8, 0.5) 100%);">
+
+        <!-- 暖色网格背景 -->
+        <div class="absolute inset-0 pointer-events-none" style="background-image:
+            linear-gradient(rgba(255, 140, 50, 0.07) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 140, 50, 0.07) 1px, transparent 1px);
+            background-size: 50px 50px;"></div>
+
+        <!-- 暖色辉光球 -->
+        <div class="absolute top-1/2 left-0 w-96 h-96 rounded-full opacity-40" style="background: radial-gradient(circle, rgba(255, 140, 50, 0.4) 0%, transparent 70%); filter: blur(60px);"></div>
+        <div class="absolute top-1/3 right-0 w-80 h-80 rounded-full opacity-35" style="background: radial-gradient(circle, rgba(255, 80, 80, 0.35) 0%, transparent 70%); filter: blur(60px);"></div>
+        <div class="absolute bottom-16 left-1/3 w-64 h-64 rounded-full opacity-30" style="background: radial-gradient(circle, rgba(255, 180, 80, 0.35) 0%, transparent 70%); filter: blur(50px);"></div>
+
+        <!-- 暖色脉冲波纹 -->
+        <div class="pulse-wave" style="top: 50%; left: 50%; width: 150px; height: 150px; transform: translate(-50%, -50%); border-color: rgba(255, 140, 50, 0.5);"></div>
+        <div class="pulse-wave" style="top: 25%; left: 18%; width: 80px; height: 80px; border-color: rgba(255, 180, 80, 0.45); animation-delay: 1s;"></div>
+        <div class="pulse-wave" style="bottom: 22%; right: 14%; width: 100px; height: 100px; border-color: rgba(255, 80, 80, 0.45); animation-delay: 2s;"></div>
+
+        <!-- 暖色六边形 -->
+        <div class="absolute top-10 left-1/4 opacity-30 hex-animate" style="animation-duration: 36s;">
+            <div class="hexagon" style="width: 60px; height: 34.64px; border-color: rgba(255, 140, 50, 0.45);"></div>
+        </div>
+        <div class="absolute bottom-10 right-1/4 opacity-25 hex-animate" style="animation-duration: 40s; animation-direction: reverse;">
+            <div class="hexagon" style="width: 80px; height: 46.19px; border-color: rgba(255, 80, 80, 0.45);"></div>
+        </div>
+
+        <!-- 暖色漂浮粒子 -->
+        <div class="absolute top-20 left-[12%] w-3 h-3 rounded-full opacity-70" style="background: radial-gradient(circle, #FF8C32 0%, rgba(255, 140, 50, 0.4) 60%, transparent 100%); animation: float-orb-1 12s ease-in-out infinite;"></div>
+        <div class="absolute top-32 right-[18%] w-2 h-2 rounded-full opacity-60" style="background: radial-gradient(circle, #FF5050 0%, rgba(255, 80, 80, 0.4) 60%, transparent 100%); animation: float-orb-2 14s ease-in-out infinite;"></div>
+        <div class="absolute bottom-32 left-[20%] w-4 h-4 rounded-full opacity-55" style="background: radial-gradient(circle, #FFA500 0%, rgba(255, 165, 0, 0.4) 60%, transparent 100%); animation: float-orb-3 16s ease-in-out infinite;"></div>
+        <div class="absolute bottom-20 right-[25%] w-2 h-2 rounded-full opacity-60" style="background: radial-gradient(circle, #FF8C32 0%, rgba(255, 140, 50, 0.4) 60%, transparent 100%); animation: float-orb-4 13s ease-in-out infinite;"></div>
+
+        <!-- 装饰代码注释 - 左上 -->
+        <div class="absolute top-5 left-6 code-decoration hidden lg:block" style="color: rgba(255, 140, 50, 0.55); font-size: 11px; line-height: 1.6;">
+            // SYS.REGISTRATION<br>
+            // STATUS: ACTIVE<br>
+            // MODE: WARM.WELCOME
+        </div>
+
+        <!-- 装饰代码注释 - 右上 -->
+        <div class="absolute top-5 right-6 code-decoration hidden lg:block text-right" style="color: rgba(255, 80, 80, 0.55); font-size: 11px; line-height: 1.6;">
+            // COORDINATE_OK<br>
+            // AUTH_LEVEL: 0xFF<br>
+            // CHANNEL: SECURE
+        </div>
+
+        <!-- 装饰代码注释 - 左下 -->
+        <div class="absolute bottom-5 left-6 code-decoration hidden lg:block" style="color: rgba(255, 180, 80, 0.45); font-size: 11px; line-height: 1.6;">
+            // HOTLINE.ACTIVE<br>
+            // LATENCY: 12ms
+        </div>
+
+        
+        <!-- 主卡片 -->
+        <div class="register-card relative rounded-2xl p-8 md:p-12 overflow-hidden hex-corner depth-card" style="background:
+            linear-gradient(135deg, rgba(58, 40, 8, 0.95) 0%, rgba(80, 60, 12, 0.9) 30%, rgba(70, 50, 10, 0.92) 60%, rgba(48, 35, 8, 0.95) 100%);
+            border: 1px solid rgba(255, 215, 0, 0.5);
+            box-shadow:
+                0 0 60px rgba(255, 215, 0, 0.3),
+                0 0 120px rgba(255, 193, 7, 0.15),
+                0 25px 50px rgba(0, 0, 0, 0.4),
+                inset 0 0 60px rgba(255, 215, 0, 0.08);">
+
+            <!-- 顶部光带 -->
+            <div class="absolute top-0 left-0 w-full h-1.5" style="background: linear-gradient(90deg, transparent 0%, rgba(250, 204, 21, 0.9) 25%, rgba(234, 179, 8, 1) 50%, rgba(253, 224, 71, 0.9) 75%, transparent 100%); box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);"></div>
+
+            <!-- 底部光带 -->
+            <div class="absolute bottom-0 left-0 w-full h-1.5" style="background: linear-gradient(90deg, transparent 0%, rgba(253, 224, 71, 0.9) 25%, rgba(234, 179, 8, 1) 50%, rgba(250, 204, 21, 0.9) 75%, transparent 100%); box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);"></div>
+
+            <!-- 卡片四角的黄色装饰 -->
+            <div class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2" style="border-color: rgba(255, 215, 0, 0.9); filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.7));"></div>
+            <div class="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2" style="border-color: rgba(234, 179, 8, 0.9); filter: drop-shadow(0 0 6px rgba(255, 193, 7, 0.7));"></div>
+            <div class="absolute top-3 left-3 w-2.5 h-2.5 border-t-2 border-l-2" style="border-color: rgba(253, 224, 71, 0.8); filter: drop-shadow(0 0 4px rgba(250, 204, 21, 0.6));"></div>
+            <div class="absolute bottom-3 right-3 w-2.5 h-2.5 border-b-2 border-r-2" style="border-color: rgba(253, 224, 71, 0.8); filter: drop-shadow(0 0 4px rgba(250, 204, 21, 0.6));"></div>
+
+            <!-- 卡片内部辉光球 -->
+            <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full opacity-40" style="background: radial-gradient(circle, rgba(255, 215, 0, 0.6) 0%, rgba(234, 179, 8, 0.3) 40%, transparent 70%); filter: blur(60px); animation: glowPulse 4s ease-in-out infinite;"></div>
+            <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full opacity-35" style="background: radial-gradient(circle, rgba(234, 179, 8, 0.5) 0%, rgba(202, 138, 4, 0.25) 40%, transparent 70%); filter: blur(60px); animation: glowPulse 4s ease-in-out infinite; animation-delay: 2s;"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 rounded-full opacity-20" style="background: radial-gradient(circle, rgba(253, 224, 71, 0.4) 0%, transparent 60%); filter: blur(50px);"></div>
+
+            <!-- 卡片内部网格 -->
+            <div class="absolute inset-0 pointer-events-none" style="background-image:
+                linear-gradient(rgba(255, 215, 0, 0.06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 215, 0, 0.06) 1px, transparent 1px);
+                background-size: 28px 28px;"></div>
+
+            <!-- 卡片内扫描线 -->
+            <div class="absolute inset-0 pointer-events-none overflow-hidden rounded-2xl">
+                <div class="absolute left-0 right-0 h-px" style="background: linear-gradient(90deg, transparent, rgba(253, 224, 71, 0.9), rgba(255, 215, 0, 1), rgba(253, 224, 71, 0.9), transparent); animation: scan 5s linear infinite; opacity: 0.7;"></div>
+            </div>
+
+            <!-- 数据流效果 -->
+            <div class="absolute inset-0 pointer-events-none opacity-30" style="background: repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255, 215, 0, 0.05) 2px, rgba(255, 215, 0, 0.05) 4px);"></div>
+
+            <!-- 装饰性光晕环 -->
+            <div class="absolute top-1/4 right-8 w-20 h-20 rounded-full border border-dashed opacity-30" style="border-color: rgba(255, 215, 0, 0.5); animation: spin 20s linear infinite;"></div>
+            <div class="absolute bottom-1/4 left-8 w-16 h-16 rounded-full border border-dashed opacity-25" style="border-color: rgba(234, 179, 8, 0.5); animation: spin 15s linear infinite reverse;"></div>
+
 
             <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
                 <div>
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyber-blue/10 border border-cyber-blue/30 mb-6">
-                        <span class="w-2 h-2 bg-cyber-cyan rounded-full animate-pulse"></span>
-                        <span class="text-cyber-cyan text-xs tracking-wider">NOW OPEN</span>
+                    <!-- NOW OPEN 标签 -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full mb-6 relative" style="background: linear-gradient(90deg, rgba(255, 215, 0, 0.2) 0%, rgba(234, 179, 8, 0.12) 100%); border: 1px solid rgba(255, 215, 0, 0.55); box-shadow: 0 0 20px rgba(255, 215, 0, 0.25);">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style="background: #EAB308;"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2" style="background: #FACC15;"></span>
+                        </span>
+                        <span class="text-xs tracking-[0.25em] uppercase font-mono font-medium" style="color: #FACC15;">// NOW OPEN</span>
+                       
                     </div>
-                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-6 text-glow font-display" style="font-size:28px;">立即报名</h3>
-                    <div class="space-y-5 text-gray-300">
-                        <div class="flex items-start gap-3 p-3 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
-                            <span class="text-cyber-cyan mt-0.5 font-bold">▸</span>
-                            <div>
-                                <p class="font-medium text-white">活动对象</p>
-                                <p class="text-sm text-cyber-gray mt-0.5">对具身智能机器人有浓厚兴趣的技术开发者、高校师生</p>
+
+                    <!-- 标题 -->
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-3 font-display" style="text-shadow: 0 0 20px rgba(255, 215, 0, 0.9), 0 0 40px rgba(255, 193, 7, 0.5), 0 0 60px rgba(253, 224, 71, 0.3);">立即报名</h3>
+
+                    <!-- 标题下装饰线 -->
+                    <div class="flex items-center gap-3 mb-7">
+                        <div class="h-px w-16" style="background: linear-gradient(90deg, rgba(255, 215, 0, 0.9) 0%, transparent 100%);"></div>
+                        <span class="text-[10px] tracking-[0.3em] uppercase font-mono" style="color: rgba(253, 224, 71, 0.85);">// JOIN US</span>
+                        <div class="h-px flex-1" style="background: linear-gradient(90deg, transparent 0%, rgba(234, 179, 8, 0.35) 100%);"></div>
+                    </div>
+
+                    <!-- 信息列表 -->
+                    <div class="space-y-4">
+                        <!-- 活动对象 -->
+                        <div class="flex items-start gap-4 p-5 rounded-xl relative overflow-hidden group" style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.12) 0%, rgba(234, 179, 8, 0.06) 50%, rgba(202, 138, 4, 0.04) 100%); border: 1px solid rgba(255, 215, 0, 0.35); transition: all 0.3s ease;">
+                            <div class="absolute left-0 top-0 w-1.5 h-full" style="background: linear-gradient(180deg, rgba(253, 224, 71, 1) 0%, rgba(234, 179, 8, 1) 50%, rgba(202, 138, 4, 1) 100%); box-shadow: 0 0 12px rgba(255, 215, 0, 0.7);"></div>
+                            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300" style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.05) 0%, transparent 50%);"></div>
+                            <span class="mt-0.5 font-bold text-xl flex-shrink-0" style="color: rgba(253, 224, 71, 0.9); text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);">◈</span>
+                            <div class="flex-1 relative z-10">
+                                <p class="font-medium text-lg" style="color: rgba(253, 224, 71, 0.95);">活动对象</p>
+                                <p class="text-sm text-cyber-gray mt-1.5 leading-relaxed">对具身智能机器人有浓厚兴趣的技术开发者、高校师生</p>
                             </div>
                         </div>
-                        <div class="flex items-start gap-3 p-3 rounded-lg bg-cyber-blue/5 border border-cyber-blue/10">
-                            <span class="text-cyber-cyan mt-0.5 font-bold">▸</span>
-                            <div>
-                                <p class="font-medium text-white">报名时间</p>
-                                <p class="text-sm text-cyber-gray mt-0.5">即日起 — 8月31日</p>
+                        <!-- 报名时间 -->
+                        <div class="flex items-start gap-4 p-5 rounded-xl relative overflow-hidden group" style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.12) 0%, rgba(234, 179, 8, 0.06) 50%, rgba(202, 138, 4, 0.04) 100%); border: 1px solid rgba(255, 215, 0, 0.35); transition: all 0.3s ease;">
+                            <div class="absolute left-0 top-0 w-1.5 h-full" style="background: linear-gradient(180deg, rgba(253, 224, 71, 1) 0%, rgba(234, 179, 8, 1) 50%, rgba(202, 138, 4, 1) 100%); box-shadow: 0 0 12px rgba(255, 215, 0, 0.7);"></div>
+                            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300" style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.05) 0%, transparent 50%);"></div>
+                            <span class="mt-0.5 font-bold text-xl flex-shrink-0" style="color: rgba(253, 224, 71, 0.9); text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);">◈</span>
+                            <div class="flex-1 relative z-10">
+                                <p class="font-medium text-lg" style="color: rgba(253, 224, 71, 0.95);">报名时间</p>
+                                <p class="text-sm text-cyber-gray mt-1.5 leading-relaxed">即日起 — 8月31日</p>
                             </div>
+                        </div>
+                    </div>
+
+                    <!-- 底部状态指示 -->
+                    <div class="mt-7 flex items-center gap-3 text-[10px] font-mono" style="color: rgba(255, 215, 0, 0.7);">
+                        <div class="flex gap-1">
+                            <div class="w-1.5 h-1.5 rounded-full animate-pulse" style="background: #EAB308;"></div>
+                            <div class="w-1.5 h-1.5 rounded-full animate-pulse" style="background: #FACC15; animation-delay: 0.2s;"></div>
+                            <div class="w-1.5 h-1.5 rounded-full animate-pulse" style="background: #CA8A04; animation-delay: 0.4s;"></div>
                         </div>
                          
+                        <div class="h-px flex-1" style="background: linear-gradient(90deg, rgba(255, 215, 0, 0.3) 0%, transparent 100%);"></div>
                     </div>
                 </div>
 
                 <div class="flex flex-col items-center">
+                    <!-- 二维码容器 -->
                     <div class="relative group">
-                        <div class="absolute -inset-2 bg-gradient-to-r from-cyber-blue to-cyber-cyan rounded-xl blur opacity-30 group-hover:opacity-50 transition-all"></div>
-                        <div class="relative w-52 h-52 bg-white rounded-xl p-3 shadow-2xl overflow-hidden">
-                            <img src="code-bajie.jpg" alt="八界小助手报名二维码" class="w-full h-full object-cover rounded-lg"/>
+                        <!-- 外层光晕 -->
+                        <div class="absolute -inset-4 rounded-3xl opacity-40 group-hover:opacity-70 transition-all duration-500" style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.8) 0%, rgba(234, 179, 8, 0.6) 50%, rgba(253, 224, 71, 0.8) 100%); filter: blur(20px);"></div>
+                        <!-- 动画渐变边框 -->
+                        <div class="absolute -inset-[2px] rounded-xl" style="background: linear-gradient(135deg, rgba(253, 224, 71, 1), rgba(255, 215, 0, 1), rgba(234, 179, 8, 1), rgba(202, 138, 4, 1), rgba(253, 224, 71, 1)); background-size: 300% 300%; animation: borderGradient 5s linear infinite;"></div>
+                        <!-- 白色内框 -->
+                        <div class="relative w-52 h-52 bg-white/95 backdrop-blur-sm rounded-xl p-3 shadow-2xl overflow-hidden" style="box-shadow: 0 20px 40px rgba(255, 215, 0, 0.2), inset 0 0 20px rgba(255, 215, 0, 0.05);">
+                            <img src="https://www.ecovacs-tech.com/uploads/img-1783061002598-764802409.jpg" alt="八界小助手报名二维码" class="w-full h-full object-cover rounded-lg"/>
+                        </div>
+                        <!-- 二维码四角装饰 -->
+                        <div class="absolute -top-1.5 -left-1.5 w-6 h-6 border-t-2 border-l-2" style="border-color: rgba(253, 224, 71, 0.9); filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.8));"></div>
+                        <div class="absolute -top-1.5 -right-1.5 w-6 h-6 border-t-2 border-r-2" style="border-color: rgba(253, 224, 71, 0.9); filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.8));"></div>
+                        <div class="absolute -bottom-1.5 -left-1.5 w-6 h-6 border-b-2 border-l-2" style="border-color: rgba(234, 179, 8, 0.9); filter: drop-shadow(0 0 6px rgba(255, 193, 7, 0.8));"></div>
+                        <div class="absolute -bottom-1.5 -right-1.5 w-6 h-6 border-b-2 border-r-2" style="border-color: rgba(234, 179, 8, 0.9); filter: drop-shadow(0 0 6px rgba(255, 193, 7, 0.8));"></div>
+                        <!-- 顶部 SCAN 徽章 -->
+                        <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full text-[10px] font-mono font-bold tracking-wider" style="background: linear-gradient(90deg, rgba(253, 224, 71, 1), rgba(255, 215, 0, 1), rgba(234, 179, 8, 1)); color: #1a1505; box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);">SCAN</div>
+                        <!-- 装饰性星标 -->
+                        <div class="absolute -top-2 -right-6 opacity-60 group-hover:opacity-100 transition-opacity" style="animation: floatStar 3s ease-in-out infinite;">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="rgba(253, 224, 71, 0.9)" style="filter: drop-shadow(0 0 4px rgba(255, 215, 0, 0.8));">
+                                <path d="M12 2L13.5 8.5L20 10L13.5 11.5L12 18L10.5 11.5L4 10L10.5 8.5L12 2Z" />
+                            </svg>
+                        </div>
+                        <div class="absolute -bottom-2 -left-6 opacity-60 group-hover:opacity-100 transition-opacity" style="animation: floatStar 3s ease-in-out infinite; animation-delay: 1.5s;">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="rgba(255, 215, 0, 0.9)" style="filter: drop-shadow(0 0 4px rgba(255, 193, 7, 0.8));">
+                                <path d="M12 2L13.5 8.5L20 10L13.5 11.5L12 18L10.5 11.5L4 10L10.5 8.5L12 2Z" />
+                            </svg>
                         </div>
                     </div>
-                    <p class="text-cyber-gray text-sm mt-5 flex items-center gap-2">
+                    <!-- 扫码提示 -->
+                    <div class="mt-8 flex flex-col items-center gap-2.5">
+                        <div class="flex items-center gap-2 text-xs font-mono">
+                            <span class="relative flex h-1.5 w-1.5">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style="background: rgba(255, 215, 0, 1);"></span>
+                                <span class="relative inline-flex rounded-full h-1.5 w-1.5" style="background: rgba(234, 179, 8, 1);"></span>
+                            </span>
+                            <span class="tracking-[0.2em] uppercase" style="color: rgba(253, 224, 71, 0.9);">// SCAN TO JOIN</span>
+                        </div>
+                        <p class="text-cyber-gray text-sm">
+                           扫码添加“八界小助手”报名参赛
+                        </p>
+                    </div>
 
-                       扫码添加“八界小助手”报名参赛
-                    </p>
+                    <!-- 底部装饰星标 -->
+                    <div class="mt-5 flex items-center gap-3">
+                        <div class="h-px w-10" style="background: linear-gradient(90deg, transparent, rgba(253, 224, 71, 0.7));"></div>
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="rgba(255, 215, 0, 0.95)" style="filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.8)); animation: starPulse 2s ease-in-out infinite;">
+                            <path d="M12 2L13.5 8.5L20 10L13.5 11.5L12 18L10.5 11.5L4 10L10.5 8.5L12 2Z" />
+                        </svg>
+                        <div class="h-px w-10" style="background: linear-gradient(90deg, rgba(234, 179, 8, 0.7), transparent);"></div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1409,7 +1611,45 @@
             0%, 100% { opacity: 0.3; transform: translateY(0); }
             50% { opacity: 1; transform: translateY(2px); }
         }
+
+        /* 辉光球脉动动画 */
+        @keyframes glowPulse {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.1); }
+        }
+
+        /* 装饰环旋转动画 */
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* 星标浮动动画 */
+        @keyframes floatStar {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-6px) rotate(15deg); }
+        }
+
+        /* 星标脉动动画 */
+        @keyframes starPulse {
+            0%, 100% { opacity: 0.7; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* 卡片悬停效果 */
+        .register-card .group:hover {
+            transform: translateY(-2px);
+        }
+        .register-card .group {
+            transition: transform 0.3s ease;
+        }
     </style>
+
+    <!-- 访客统计：右下角透明最小字 -->
+    <!-- 使用 hitscounter.dev SVG badge 统计并显示 -->
+    <div id="visitor-counter" class="visitor-counter" aria-hidden="true">
+        <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fbajie-devcon-2026.com&label=&icon=&color=%23111111" alt="访客统计" />
+    </div>
 
 </body>
 </html>
